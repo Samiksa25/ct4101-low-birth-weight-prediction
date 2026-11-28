@@ -110,4 +110,4 @@ This project is for academic purposes. The models are not intended to provide me
 
 ## Assistance Declaration
 
-I used AI tools to help me understand parts of the project, work through some Python code and organise the project documentation. I reviewed the code and results while completing the work. Any external resources and assistance have been acknowledged in line with the module's academic integrity guidelines.
+I used AI tools to help me understand certain parts of the project and organise the project documentation.
